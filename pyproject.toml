@@ -1,0 +1,13 @@
+[project]
+name = "resume-shortlister"
+version = "0.1.0"
+description = "CLI tool that parses PDF and DOCX resumes and shortlists candidates against a job description using Groq LLMs and Pydantic."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=1.5.0",
+    "pydantic>=2.13.4",
+    "pypdf>=6.14.2",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.0.0",
+]
